@@ -1,0 +1,5 @@
+weights/
+__pycache__/
+.venv/
+cat.png
+reference.png
